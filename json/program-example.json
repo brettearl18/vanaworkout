@@ -1,0 +1,238 @@
+{
+  "title": "4-Week Beginner Strength Program",
+  "description": "A comprehensive strength training program designed for beginners to build a solid foundation",
+  "weeks": 4,
+  "workouts": [
+    {
+      "name": "Upper Body Push",
+      "dayIndex": 0,
+      "order": 0,
+      "notes": "Focus on chest, shoulders, and triceps. Rest 2-3 minutes between sets.",
+      "exercises": [
+        {
+          "name": "Barbell Bench Press",
+          "notes": "Focus on controlled movement, full range of motion",
+          "youtubeUrl": "https://www.youtube.com/watch?v=rT7DgCr-3pg",
+          "order": 0,
+          "sets": [
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2-3 min"
+            },
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2-3 min"
+            },
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2-3 min"
+            }
+          ]
+        },
+        {
+          "name": "Barbell Overhead Press",
+          "notes": "Keep core tight, press straight up",
+          "order": 1,
+          "sets": [
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2 min"
+            },
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2 min"
+            },
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2 min"
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell Triceps Kickback",
+          "order": 2,
+          "sets": [
+            {
+              "reps": 12,
+              "target": "12-15",
+              "tempo": "2-0-1",
+              "rest": "90 sec"
+            },
+            {
+              "reps": 12,
+              "target": "12-15",
+              "tempo": "2-0-1",
+              "rest": "90 sec"
+            },
+            {
+              "reps": 12,
+              "target": "12-15",
+              "tempo": "2-0-1",
+              "rest": "90 sec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lower Body",
+      "dayIndex": 1,
+      "order": 1,
+      "notes": "Focus on legs and glutes. Maintain proper form throughout.",
+      "exercises": [
+        {
+          "name": "Barbell Back Squat",
+          "notes": "Go to parallel or below, keep knees tracking toes",
+          "order": 0,
+          "sets": [
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "3 min"
+            },
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "3 min"
+            },
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "3 min"
+            }
+          ]
+        },
+        {
+          "name": "Barbell Romanian Deadlift",
+          "notes": "Feel stretch in hamstrings, keep back neutral",
+          "order": 1,
+          "sets": [
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2-3 min"
+            },
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2-3 min"
+            },
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2-3 min"
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell Walking Lunge",
+          "order": 2,
+          "sets": [
+            {
+              "reps": 12,
+              "target": "12 per leg",
+              "rest": "90 sec"
+            },
+            {
+              "reps": 12,
+              "target": "12 per leg",
+              "rest": "90 sec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Upper Body Pull",
+      "dayIndex": 2,
+      "order": 2,
+      "notes": "Focus on back and biceps",
+      "exercises": [
+        {
+          "name": "Barbell Bent-Over Row",
+          "notes": "Pull to lower ribs, squeeze shoulder blades",
+          "order": 0,
+          "sets": [
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2-3 min"
+            },
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2-3 min"
+            },
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2-3 min"
+            }
+          ]
+        },
+        {
+          "name": "Pull-Up",
+          "notes": "Full range of motion, controlled negative",
+          "order": 1,
+          "sets": [
+            {
+              "reps": undefined,
+              "target": "As many as possible",
+              "rest": "2 min"
+            },
+            {
+              "reps": undefined,
+              "target": "As many as possible",
+              "rest": "2 min"
+            },
+            {
+              "reps": undefined,
+              "target": "As many as possible",
+              "rest": "2 min"
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell Biceps Curl",
+          "order": 2,
+          "sets": [
+            {
+              "reps": 12,
+              "target": "12-15",
+              "tempo": "2-0-1",
+              "rest": "60 sec"
+            },
+            {
+              "reps": 12,
+              "target": "12-15",
+              "tempo": "2-0-1",
+              "rest": "60 sec"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+

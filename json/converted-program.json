@@ -1,0 +1,797 @@
+{
+  "title": "Female Focus — Glute Dominant 4-Day Split",
+  "description": "Progression: Choose a load you can complete with ~1–2 reps in reserve (RIR). When you hit the top of the rep range for all sets with good form, increase load 2.5–5% next week (or the smallest increment available).",
+  "weeks": 4,
+  "workouts": [
+    {
+      "name": "Lower A — Glutes + Hamstrings (Strength)",
+      "dayIndex": 0,
+      "order": 0,
+      "notes": "Focus: Glutes, Hamstrings\n\nInjury Considerations: Low-back sensitive: keep RDL loads conservative and prioritise hip thrust/glute drive machine. Knee pain: shorten lunge stride and reduce depth; keep shin angle comfortable.",
+      "exercises": [
+        {
+          "name": "Band Lateral Walk",
+          "notes": "Keep knees tracking toes; stay under tension.",
+          "order": 0,
+          "sets": [
+            {
+              "target": "12 steps each way",
+              "rest": "30 sec"
+            },
+            {
+              "target": "12 steps each way",
+              "rest": "30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Band Glute Bridge",
+          "notes": "Pause 1s at top; ribs down.",
+          "order": 1,
+          "sets": [
+            {
+              "reps": 12,
+              "target": "12",
+              "rest": "30 sec"
+            },
+            {
+              "reps": 12,
+              "target": "12",
+              "rest": "30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Bodyweight Squat",
+          "notes": "Smooth reps; brace lightly.",
+          "order": 2,
+          "sets": [
+            {
+              "reps": 10,
+              "target": "10",
+              "rest": "30 sec"
+            },
+            {
+              "reps": 10,
+              "target": "10",
+              "rest": "30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Barbell Hip Thrust",
+          "notes": "2s squeeze at top; avoid over-arching low back.",
+          "order": 3,
+          "sets": [
+            {
+              "target": "6-8",
+              "rest": "2 min 30 sec"
+            },
+            {
+              "target": "6-8",
+              "rest": "2 min 30 sec"
+            },
+            {
+              "target": "6-8",
+              "rest": "2 min 30 sec"
+            },
+            {
+              "target": "6-8",
+              "rest": "2 min 30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Barbell Romanian Deadlift (RDL)",
+          "notes": "Hinge from hips; keep bar close and spine neutral.",
+          "order": 4,
+          "sets": [
+            {
+              "target": "6-8",
+              "rest": "2 min 30 sec"
+            },
+            {
+              "target": "6-8",
+              "rest": "2 min 30 sec"
+            },
+            {
+              "target": "6-8",
+              "rest": "2 min 30 sec"
+            },
+            {
+              "target": "6-8",
+              "rest": "2 min 30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell Reverse Lunge",
+          "notes": "Long enough stride to feel glute; drive through mid-foot/heel.",
+          "order": 5,
+          "sets": [
+            {
+              "target": "8-10/leg",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10/leg",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10/leg",
+              "rest": "1 min 30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Cable Pull-Through",
+          "notes": "Hips back then snap forward; ribs down.",
+          "order": 6,
+          "sets": [
+            {
+              "target": "10-12",
+              "rest": "1 min 15 sec"
+            },
+            {
+              "target": "10-12",
+              "rest": "1 min 15 sec"
+            },
+            {
+              "target": "10-12",
+              "rest": "1 min 15 sec"
+            }
+          ]
+        },
+        {
+          "name": "Seated Leg Curl",
+          "notes": "Control the eccentric; full squeeze.",
+          "order": 7,
+          "sets": [
+            {
+              "target": "10-12",
+              "rest": "1 min 15 sec"
+            },
+            {
+              "target": "10-12",
+              "rest": "1 min 15 sec"
+            },
+            {
+              "target": "10-12",
+              "rest": "1 min 15 sec"
+            }
+          ]
+        },
+        {
+          "name": "Standing Calf Raise Machine",
+          "notes": "Full stretch; pause at top.",
+          "order": 8,
+          "sets": [
+            {
+              "target": "10-15",
+              "rest": "1 min"
+            },
+            {
+              "target": "10-15",
+              "rest": "1 min"
+            },
+            {
+              "target": "10-15",
+              "rest": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Plank",
+          "notes": "Ribs down; glutes lightly squeezed.",
+          "order": 9,
+          "sets": [
+            {
+              "target": "30-60s",
+              "rest": "45 sec"
+            },
+            {
+              "target": "30-60s",
+              "rest": "45 sec"
+            },
+            {
+              "target": "30-60s",
+              "rest": "45 sec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Upper A — Back + Shoulders + Arms (Posture First)",
+      "dayIndex": 1,
+      "order": 1,
+      "notes": "Focus: Back, Shoulders, Arms\n\nInjury Considerations: Shoulder pain: keep pressing neutral-grip and prioritise face pulls; avoid upright rows. Elbow pain: reduce curl/pressdown volume and keep reps controlled.",
+      "exercises": [
+        {
+          "name": "Band Pull-Apart",
+          "notes": "Squeeze shoulder blades; keep ribs down.",
+          "order": 0,
+          "sets": [
+            {
+              "reps": 15,
+              "target": "15",
+              "rest": "30 sec"
+            },
+            {
+              "reps": 15,
+              "target": "15",
+              "rest": "30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Band Face Pull",
+          "notes": "Pull to eye line; elbows high.",
+          "order": 1,
+          "sets": [
+            {
+              "reps": 12,
+              "target": "12",
+              "rest": "30 sec"
+            },
+            {
+              "reps": 12,
+              "target": "12",
+              "rest": "30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Lat Pulldown Machine",
+          "notes": "Pull to upper chest; avoid behind-neck.",
+          "order": 2,
+          "sets": [
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Seated Row Machine",
+          "notes": "Chest tall; squeeze mid-back.",
+          "order": 3,
+          "sets": [
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell Shoulder Press",
+          "notes": "Neutral grip if shoulders cranky; don’t over-arch.",
+          "order": 4,
+          "sets": [
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell Lateral Raise",
+          "notes": "Stop at shoulder height; slow lower.",
+          "order": 5,
+          "sets": [
+            {
+              "target": "12-15",
+              "rest": "1 min"
+            },
+            {
+              "target": "12-15",
+              "rest": "1 min"
+            },
+            {
+              "target": "12-15",
+              "rest": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Cable Face Pull",
+          "notes": "Control; squeeze rear delts.",
+          "order": 6,
+          "sets": [
+            {
+              "target": "12-15",
+              "rest": "1 min"
+            },
+            {
+              "target": "12-15",
+              "rest": "1 min"
+            },
+            {
+              "target": "12-15",
+              "rest": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "EZ-Bar Curl",
+          "notes": "No swinging; wrists neutral.",
+          "order": 7,
+          "sets": [
+            {
+              "target": "10-12",
+              "rest": "1 min"
+            },
+            {
+              "target": "10-12",
+              "rest": "1 min"
+            },
+            {
+              "target": "10-12",
+              "rest": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Cable Triceps Pushdown (rope)",
+          "notes": "Elbows pinned; spread rope at bottom.",
+          "order": 8,
+          "sets": [
+            {
+              "target": "10-12",
+              "rest": "1 min"
+            },
+            {
+              "target": "10-12",
+              "rest": "1 min"
+            },
+            {
+              "target": "10-12",
+              "rest": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Hip Abductor Machine",
+          "notes": "Light pump work if you want extra glute volume.",
+          "order": 9,
+          "sets": [
+            {
+              "reps": 20,
+              "target": "20",
+              "rest": "45 sec"
+            },
+            {
+              "reps": 20,
+              "target": "20",
+              "rest": "45 sec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Lower B — Glutes + Quads (Hypertrophy)",
+      "dayIndex": 3,
+      "order": 2,
+      "notes": "Focus: Glutes, Quads\n\nInjury Considerations: Knee pain: reduce squat depth/volume; keep step-up height low and leg extensions light. Low-back sensitive: keep squat depth where pelvis stays neutral; prioritise glute drive machine.",
+      "exercises": [
+        {
+          "name": "Band Monster Walk",
+          "notes": "Stay under tension; small controlled steps.",
+          "order": 0,
+          "sets": [
+            {
+              "target": "10 steps forward/back",
+              "rest": "30 sec"
+            },
+            {
+              "target": "10 steps forward/back",
+              "rest": "30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Glute Bridge",
+          "notes": "Squeeze at top; ribs down.",
+          "order": 1,
+          "sets": [
+            {
+              "reps": 12,
+              "target": "12",
+              "rest": "30 sec"
+            },
+            {
+              "reps": 12,
+              "target": "12",
+              "rest": "30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Step-Up (bodyweight)",
+          "notes": "Low box height; controlled eccentric.",
+          "order": 2,
+          "sets": [
+            {
+              "target": "8/leg",
+              "rest": "45 sec"
+            },
+            {
+              "target": "8/leg",
+              "rest": "45 sec"
+            }
+          ]
+        },
+        {
+          "name": "Barbell Back Squat",
+          "notes": "Depth as tolerated; knees track toes; brace.",
+          "order": 3,
+          "sets": [
+            {
+              "target": "6-8",
+              "rest": "2 min 30 sec"
+            },
+            {
+              "target": "6-8",
+              "rest": "2 min 30 sec"
+            },
+            {
+              "target": "6-8",
+              "rest": "2 min 30 sec"
+            },
+            {
+              "target": "6-8",
+              "rest": "2 min 30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Glute Drive Machine",
+          "notes": "Pause at top; avoid lumbar overextension.",
+          "order": 4,
+          "sets": [
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell Step-Up",
+          "notes": "Drive through working heel; stand fully tall.",
+          "order": 5,
+          "sets": [
+            {
+              "target": "8-10/leg",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10/leg",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10/leg",
+              "rest": "1 min 30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Leg Extension",
+          "notes": "Smooth reps; stop short of painful lockout.",
+          "order": 6,
+          "sets": [
+            {
+              "target": "12-15",
+              "rest": "1 min 15 sec"
+            },
+            {
+              "target": "12-15",
+              "rest": "1 min 15 sec"
+            },
+            {
+              "target": "12-15",
+              "rest": "1 min 15 sec"
+            }
+          ]
+        },
+        {
+          "name": "Cable Hip Extension Kickback",
+          "notes": "No low-back arch; squeeze glute.",
+          "order": 7,
+          "sets": [
+            {
+              "target": "12-15/leg",
+              "rest": "1 min"
+            },
+            {
+              "target": "12-15/leg",
+              "rest": "1 min"
+            },
+            {
+              "target": "12-15/leg",
+              "rest": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Hip Abductor Machine",
+          "notes": "Controlled; constant tension.",
+          "order": 8,
+          "sets": [
+            {
+              "target": "12-20",
+              "rest": "1 min"
+            },
+            {
+              "target": "12-20",
+              "rest": "1 min"
+            },
+            {
+              "target": "12-20",
+              "rest": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Dead Bug",
+          "notes": "Keep low back flat; slow tempo.",
+          "order": 9,
+          "sets": [
+            {
+              "target": "8-10/side",
+              "rest": "45 sec"
+            },
+            {
+              "target": "8-10/side",
+              "rest": "45 sec"
+            },
+            {
+              "target": "8-10/side",
+              "rest": "45 sec"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Upper B — Chest + Shoulders + Back + Arms",
+      "dayIndex": 4,
+      "order": 3,
+      "notes": "Focus: Chest, Shoulders, Back, Arms\n\nInjury Considerations: Shoulder pain: reduce fly ROM and keep pressing neutral-grip; prioritise rear delts/face pulls. Wrist pain: consider neutral grips and avoid deep push-up angles.",
+      "exercises": [
+        {
+          "name": "Band Pull-Apart",
+          "notes": "Squeeze shoulder blades; smooth reps.",
+          "order": 0,
+          "sets": [
+            {
+              "reps": 15,
+              "target": "15",
+              "rest": "30 sec"
+            },
+            {
+              "reps": 15,
+              "target": "15",
+              "rest": "30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Incline Push-Up",
+          "notes": "Hands elevated; elbows ~45°.",
+          "order": 1,
+          "sets": [
+            {
+              "target": "8-12",
+              "rest": "45 sec"
+            },
+            {
+              "target": "8-12",
+              "rest": "45 sec"
+            }
+          ]
+        },
+        {
+          "name": "Dumbbell Bench Press",
+          "notes": "Wrists stacked; control the bottom.",
+          "order": 2,
+          "sets": [
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Chest-Supported Dumbbell Row",
+          "notes": "Row to hips; avoid shrugging.",
+          "order": 3,
+          "sets": [
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Arnold Press",
+          "notes": "If shoulders cranky, swap to Dumbbell Shoulder Press.",
+          "order": 4,
+          "sets": [
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            },
+            {
+              "target": "8-10",
+              "rest": "1 min 30 sec"
+            }
+          ]
+        },
+        {
+          "name": "Cable Rear Delt Fly",
+          "notes": "Small arc; squeeze rear delts.",
+          "order": 5,
+          "sets": [
+            {
+              "target": "12-15",
+              "rest": "1 min"
+            },
+            {
+              "target": "12-15",
+              "rest": "1 min"
+            },
+            {
+              "target": "12-15",
+              "rest": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Cable Chest Fly",
+          "notes": "Slight bend in elbows; controlled stretch.",
+          "order": 6,
+          "sets": [
+            {
+              "target": "12-15",
+              "rest": "1 min"
+            },
+            {
+              "target": "12-15",
+              "rest": "1 min"
+            },
+            {
+              "target": "12-15",
+              "rest": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Hammer Curl",
+          "notes": "Neutral grip; strict reps.",
+          "order": 7,
+          "sets": [
+            {
+              "target": "10-12",
+              "rest": "1 min"
+            },
+            {
+              "target": "10-12",
+              "rest": "1 min"
+            },
+            {
+              "target": "10-12",
+              "rest": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Overhead Cable Triceps Extension",
+          "notes": "Elbows stable; move only at the elbow.",
+          "order": 8,
+          "sets": [
+            {
+              "target": "10-12",
+              "rest": "1 min"
+            },
+            {
+              "target": "10-12",
+              "rest": "1 min"
+            },
+            {
+              "target": "10-12",
+              "rest": "1 min"
+            }
+          ]
+        },
+        {
+          "name": "Cable Hip Abduction",
+          "notes": "Light finisher for extra glute volume.",
+          "order": 9,
+          "sets": [
+            {
+              "target": "15/leg",
+              "rest": "45 sec"
+            },
+            {
+              "target": "15/leg",
+              "rest": "45 sec"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

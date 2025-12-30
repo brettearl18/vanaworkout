@@ -1,0 +1,208 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  ADMIN
+  CLIENT
+}
+
+enum ProgramAssignmentStatus {
+  ACTIVE
+  COMPLETED
+  PAUSED
+}
+
+enum WorkoutSessionStatus {
+  NOT_STARTED
+  IN_PROGRESS
+  COMPLETED
+  SKIPPED
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  name      String?
+  role      UserRole @default(CLIENT)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  // Supabase auth UUID
+  supabaseId String? @unique
+
+  clientProfile   ClientProfile?
+  createdPrograms Program[]           @relation("ProgramCreator")
+  assignments     ProgramAssignment[]
+  workoutSessions WorkoutSession[]
+  checkIns        CheckIn[]
+
+  @@map("users")
+}
+
+model ClientProfile {
+  id        String   @id @default(uuid())
+  userId    String   @unique
+  metrics   Json? // Flexible JSON for weight, body fat, etc.
+  goals     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("client_profiles")
+}
+
+model Program {
+  id          String   @id @default(uuid())
+  title       String
+  description String?
+  category    String? // e.g., "strength", "hypertrophy", "endurance", "rehabilitation", "beginner", "intermediate", "advanced", "weight-loss", "muscle-gain"
+  archived    Boolean  @default(false)
+  createdBy   String
+  weeks       Int?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  creator          User                @relation("ProgramCreator", fields: [createdBy], references: [id])
+  assignments      ProgramAssignment[]
+  workoutTemplates WorkoutTemplate[]
+
+  @@map("programs")
+}
+
+model ProgramAssignment {
+  id        String                  @id @default(uuid())
+  programId String
+  clientId  String
+  startDate DateTime                @default(now())
+  status    ProgramAssignmentStatus @default(ACTIVE)
+  createdAt DateTime                @default(now())
+  updatedAt DateTime                @updatedAt
+
+  program Program @relation(fields: [programId], references: [id], onDelete: Cascade)
+  client  User    @relation(fields: [clientId], references: [id], onDelete: Cascade)
+
+  @@unique([programId, clientId])
+  @@map("program_assignments")
+}
+
+model WorkoutTemplate {
+  id        String   @id @default(uuid())
+  programId String
+  name      String
+  dayIndex  Int // Day of week or program day
+  order     Int      @default(0)
+  notes     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  program   Program            @relation(fields: [programId], references: [id], onDelete: Cascade)
+  exercises ExerciseTemplate[]
+  sessions  WorkoutSession[]
+
+  @@map("workout_templates")
+}
+
+// Exercise Library - Reusable exercises
+model Exercise {
+  id                   String   @id @default(uuid())
+  name                 String
+  description          String?
+  primaryMuscle        String? // e.g., "chest", "back", "legs", "shoulders", "arms", "core"
+  secondaryMuscles     String[] // Array of secondary muscle groups
+  equipment            String? // e.g., "barbell", "dumbbell", "bodyweight", "machine", "cable"
+  category             String? // e.g., "strength", "cardio", "mobility", "plyometric"
+  instructions         String? // Step-by-step instructions
+  youtubeUrl           String? // YouTube video URL or video ID
+  imageUrl             String?
+  tags                 String[] // Additional tags for search
+  injuryConsiderations String? // Notes for future AI integration
+  createdAt            DateTime @default(now())
+  updatedAt            DateTime @updatedAt
+
+  exerciseTemplates ExerciseTemplate[]
+
+  @@map("exercises")
+}
+
+model ExerciseTemplate {
+  id                String   @id @default(uuid())
+  workoutTemplateId String
+  exerciseId        String? // Reference to Exercise library (optional for backwards compatibility)
+  name              String // Exercise name (from library or custom)
+  notes             String? // Workout-specific notes
+  youtubeUrl        String? // YouTube video URL (can override library default)
+  sets              Json // Array of { reps, target, tempo, rest }
+  order             Int      @default(0)
+  isWarmup          Boolean  @default(false) // Warm-up/activation exercise
+  technique         String? // e.g., "superset", "drop-set", "rest-pause", "cluster-set", "giant-set", "circuit"
+  supersetGroupId   String? // Group ID for exercises in the same superset
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  exercise        Exercise?       @relation(fields: [exerciseId], references: [id], onDelete: SetNull)
+  workoutTemplate WorkoutTemplate @relation(fields: [workoutTemplateId], references: [id], onDelete: Cascade)
+
+  @@map("exercise_templates")
+}
+
+model WorkoutSession {
+  id                String               @id @default(uuid())
+  clientId          String
+  workoutTemplateId String
+  date              DateTime             @default(now())
+  status            WorkoutSessionStatus @default(NOT_STARTED)
+  notes             String?
+  startedAt         DateTime?
+  completedAt       DateTime?
+  createdAt         DateTime             @default(now())
+  updatedAt         DateTime             @updatedAt
+
+  client          User            @relation(fields: [clientId], references: [id], onDelete: Cascade)
+  workoutTemplate WorkoutTemplate @relation(fields: [workoutTemplateId], references: [id], onDelete: Cascade)
+  setLogs         SetLog[]
+
+  @@map("workout_sessions")
+}
+
+model SetLog {
+  id               String   @id @default(uuid())
+  workoutSessionId String
+  exerciseName     String
+  setNumber        Int
+  reps             Int?
+  weight           Float?
+  rpe              Int? // Rate of Perceived Exertion (1-10)
+  completed        Boolean  @default(false)
+  notes            String?
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  workoutSession WorkoutSession @relation(fields: [workoutSessionId], references: [id], onDelete: Cascade)
+
+  @@map("set_logs")
+}
+
+model CheckIn {
+  id        String   @id @default(uuid())
+  clientId  String
+  date      DateTime @default(now())
+  weight    Float?
+  steps     Int?
+  notes     String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  client User @relation(fields: [clientId], references: [id], onDelete: Cascade)
+
+  @@map("check_ins")
+}

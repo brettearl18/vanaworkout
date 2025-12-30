@@ -1,0 +1,107 @@
+{
+  "title": "Program Title (Required)",
+  "description": "Optional program description",
+  "category": "strength",
+  "weeks": 4,
+  "workouts": [
+    {
+      "name": "Workout Name (Required)",
+      "dayIndex": 0,
+      "order": 0,
+      "notes": "Optional workout notes",
+      "exercises": [
+        {
+          "name": "Exercise Name from Library (Required)",
+          "notes": "Optional exercise-specific notes for this workout",
+          "order": 0,
+          "isWarmup": false,
+          "technique": null,
+          "supersetGroupId": null,
+          "sets": [
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2-3 min"
+            },
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2-3 min"
+            },
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2-3 min"
+            }
+          ]
+        },
+        {
+          "name": "Another Exercise from Library",
+          "isWarmup": true,
+          "technique": null,
+          "order": 1,
+          "sets": [
+            {
+              "reps": 10,
+              "target": "10-12",
+              "tempo": "2-1-2",
+              "rest": "90 sec"
+            }
+          ]
+        },
+        {
+          "name": "Barbell Bench Press",
+          "isWarmup": false,
+          "technique": "superset",
+          "supersetGroupId": "superset-1",
+          "order": 2,
+          "sets": [
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2-3 min"
+            }
+          ]
+        },
+        {
+          "name": "Barbell Row",
+          "isWarmup": false,
+          "technique": "superset",
+          "supersetGroupId": "superset-1",
+          "order": 3,
+          "sets": [
+            {
+              "reps": 8,
+              "target": "8-10",
+              "tempo": "2-0-1",
+              "rest": "2-3 min"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Second Workout",
+      "dayIndex": 1,
+      "order": 1,
+      "exercises": [
+        {
+          "name": "Exercise Name from Library",
+          "order": 0,
+          "sets": [
+            {
+              "reps": 12,
+              "target": "12-15",
+              "rest": "60 sec"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
+
